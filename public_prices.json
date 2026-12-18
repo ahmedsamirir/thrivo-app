@@ -1,18 +1,18 @@
 {
-  "_run_at": "2026-12-17T10:39:47.564254",
-  "_date": "2026-12-17",
+  "_run_at": "2026-12-18T10:08:29.986961",
+  "_date": "2026-12-18",
   "usd_egp": {
     "asset": "usd_egp",
-    "rate": 54.16,
-    "prev_close": 54.16,
+    "rate": 54.1458,
+    "prev_close": 54.1458,
     "change_pct": 0,
     "source": "goldpricez.com"
   },
   "btc": {
     "asset": "btc",
-    "usd": 45499.0,
-    "egp": 2463119.0,
-    "change_pct_24h": 4.062919138386616,
+    "usd": 44245.0,
+    "egp": 2395559.0,
+    "change_pct_24h": -1.8602536787824357,
     "source": "coingecko"
   }
 }
